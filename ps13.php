@@ -90,7 +90,7 @@ class PS13
      */
     public function __construct(array $options = [])
     {
-        if (php_sapi_name() !== 'cli') trigger_error('DiscordPHP will not run on a webserver. Please use PHP CLI to run a DiscordPHP bot.', E_USER_ERROR);
+        if (php_sapi_name() !== 'cli') throw new \RuntimeException('DiscordPHP will not run on a webserver. Please use PHP CLI to run a DiscordPHP bot.');
 
         // x86 need gmp extension for big integer operation
         if (PHP_INT_SIZE === 4 && ! BigInt::init()) trigger_error('ext-gmp is not loaded. Permissions will NOT work correctly!', E_USER_WARNING);
@@ -346,7 +346,6 @@ class PS13
         curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 3);
         curl_setopt($ch, CURLOPT_TIMEOUT, 3);
         $page = curl_exec($ch);
-        curl_close($ch);
         if ($page) return $page;
         return false;        
     }
@@ -452,7 +451,6 @@ class PS13
                 $message = "There was an error attempting to process the request: [$http_status] $result";
                 break;
         }
-        curl_close($ch);
         return [$success, $message];
     }
 

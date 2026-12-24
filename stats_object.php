@@ -58,7 +58,7 @@ class Stats
     {
         return str_replace(
             "\n", ' ',
-            `git rev-parse --abbrev-ref HEAD; git log --oneline -1`
+            (string) shell_exec('git rev-parse --abbrev-ref HEAD; git log --oneline -1')
         );
     }
 

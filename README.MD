@@ -1,5 +1,11 @@
 PS13-Bot
 ====
+
+> [!WARNING]
+> **Deprecated & Archived:** `PS13-Bot` is no longer maintained and has been archived. It is superseded by [Valgorithms/Civilizationbot](https://github.com/Valgorithms/Civilizationbot) (**Centurion**) for [Valgorithms/Pocket-Stronghold-13](https://github.com/Valgorithms/Pocket-Stronghold-13) Fortress Mode.
+>
+> All active Discord bot integration (webhook relays, verification, server lifecycle management, and Fortress Mode directory support) now lives in [Civilizationbot](https://github.com/Valgorithms/Civilizationbot).
+
 [![Pocket Stronghold 13 Discord](https://discord.com/api/guilds/468979034571931648/widget.png?style=banner1)](https://PS13.com/discord)
 
 The official [PS13](https://PS13.com) Discord bot built on DiscordPHP with documentation [available here](http://discord-php.github.io/DiscordPHP), albeit limited at the moment, as well as a class reference. Feel free to ask questions in the Discord server above.
